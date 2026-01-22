@@ -1,0 +1,6 @@
+1. Name: Mba Emmanuel Ikechukwu
+2. Matric Number: 22CG031885
+3. Machine Learning Algorithm Used: Random Forest Classifier
+4. Model persistence method used: Pickle
+5. Live URL of the hosted application: https://titanic-yxpt.onrender.com
+6. GitHub repository link: https://github.com/MBA329/titanic.git
